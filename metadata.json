@@ -1,0 +1,6 @@
+{
+  "name": "Pet Shop Lobo",
+  "description": "Landing page moderna e responsiva do Pet Shop Lobo em Vitória da Conquista - BA. Agendamento de banho e tosa, serviços, produtos e atendimento via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
